@@ -1,0 +1,6 @@
+{
+  "name": "Akshata Shiratthi Portfolio",
+  "description": "A classic single-page developer portfolio website clone for Akshata Shiratthi featuring interactive scrolling, typing animation, and responsive layout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
